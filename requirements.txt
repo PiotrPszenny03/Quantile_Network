@@ -1,0 +1,6 @@
+ipykernel
+numpy
+pandas
+arch
+scikit-learn
+torch
